@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-28",
+  "previous_hash": "a10d1bdb808ce26b18a6499ed7899abd9d54f0b4b13cec2218d1d1355f76fda3",
+  "entries_count": 4,
+  "merkle_root": "ca58c93e1abfb486b4138ef8820e7b54a3fb21b6cc0fbcb146262b2d5057f9c9",
+  "entries": [
+    {
+      "id": "6306ade8-fc0b-4aa0-bd93-d2a455ca069c",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00008921",
+      "date": "2026-11-28",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-28",
+      "timestamp": "2026-11-29T08:45:30.386Z",
+      "signature": "w0h6CEv98rtR1yQGLKTD4D+lDBj4l3xfwUl26h20G9pufDZ2ljS7zz1/J8LkMJQYk0AiuavQsIAQHfZCX/fRDA=="
+    },
+    {
+      "id": "45f8d3b8-1c5f-4a6f-8ec3-16f89dbe5924",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00008921",
+      "date": "2026-11-28",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-28",
+      "timestamp": "2026-11-29T08:45:30.386Z",
+      "signature": "D748ZnnuKvnANBcdTFxJp1i+er3k17+e5g5MT0DxT+fulXs9t6LD5nA/9sJJQeLET9nKy22QOzi2MJXgpW19BQ=="
+    },
+    {
+      "id": "571f1467-dc20-493d-be4b-02406b0f2e69",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00017842",
+      "date": "2026-11-28",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-28",
+      "timestamp": "2026-11-29T08:45:30.386Z",
+      "signature": "cH6JUNuHP7aADbkctluTB752Wuw+xqw8Q4utl2Ha4wHRmKM+i54tDI9N6qYmVVzYaz9LgOPdo0+XyZIUAPM9BA=="
+    },
+    {
+      "id": "c11bceec-c5eb-44b4-82c1-f90f1aa43659",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00053525",
+      "date": "2026-11-28",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-28",
+      "timestamp": "2026-11-29T08:45:30.386Z",
+      "signature": "UoQDx9yWCzJe14TxdoS8+0GbVzWaa5dj5WCVSrkF3LhJPvtyy+rGUujmA5EJTlyfmBqJhPW1SKHAMwdH7jPMDA=="
+    }
+  ],
+  "day_hash": "b250e5b6d15671641df93a88c2ba4025303fbd0cb8d999bf33b512957a713807"
+}
