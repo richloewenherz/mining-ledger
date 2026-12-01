@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-30",
+  "previous_hash": "6dae2c7e63f31309eef9ad7ac00f2d045ea988aa8a16e1d8a274cebe85d0ab4b",
+  "entries_count": 4,
+  "merkle_root": "e0e76a10956655b8f4fd9dc42b1f8467aa392380c5dc206dbda3022cb884cd5c",
+  "entries": [
+    {
+      "id": "77c5c6e4-3294-4392-b17e-d6d1c8f7ee13",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00039491",
+      "date": "2026-11-30",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-30",
+      "timestamp": "2026-12-01T02:00:02.685Z",
+      "signature": "a999gCrcHWWymO9hTsiBGtxXLF8iX4el7eZLxhiztle+vo7R4aotl/T6ZqP29xtXJnvdRqxo8n6Um9r0wMw7Aw=="
+    },
+    {
+      "id": "da94d357-b0c8-48d0-b8d1-ca9f496efe5a",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00006582",
+      "date": "2026-11-30",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-30",
+      "timestamp": "2026-12-01T02:00:02.822Z",
+      "signature": "OJXbrQbb/1Uh04v4hdExn2Eo6XJgS+i/P9QMIihWkbO8tAiIa4M449PCRtu9bqBYJR2M5TOO76oOi+GfCLC7Bg=="
+    },
+    {
+      "id": "3b9f48af-3fc2-4d6f-8cf1-f4c0dad65baf",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00013164",
+      "date": "2026-11-30",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-30",
+      "timestamp": "2026-12-01T02:00:02.854Z",
+      "signature": "05aTpbYAoZVNov8yTVLOI51HcvDNKMgczH4PpkJruimkWNSr5Du4XKL/Unz81gO1gPpp7ntYWpl9TfdTRZKzCw=="
+    },
+    {
+      "id": "7e0e8bb9-d479-4561-bd5f-94372a2ccd0d",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00006582",
+      "date": "2026-11-30",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-11-30",
+      "timestamp": "2026-12-01T02:00:02.880Z",
+      "signature": "fd7k7blrJUjymxk3Rhp4EJZnGpQGFQUqGYJM8iPm1ehl7oE5qyk/8vQ4Jh1ge4IXMlZEZ2wKpFPbqCIBpMuGCQ=="
+    }
+  ],
+  "day_hash": "1192143874288c03ea6d832f7c51867e4005075db173358f403ab8d4b82da65b"
+}
