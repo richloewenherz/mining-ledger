@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-01",
+  "previous_hash": "1192143874288c03ea6d832f7c51867e4005075db173358f403ab8d4b82da65b",
+  "entries_count": 4,
+  "merkle_root": "23faa1d9ed7b2aa1ce151f182e820bf937ebb2a71bfd744b44a70eb845f8c06b",
+  "entries": [
+    {
+      "id": "917157c9-b93c-4f10-b573-415af63bfa13",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00035348",
+      "date": "2026-12-01",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-01",
+      "timestamp": "2026-12-02T02:00:03.292Z",
+      "signature": "K5biZy+SOkE3InUXcUQjy+51neUKo9gvgoaB3off+O6krWOND6NK0iYVFk2137gRn2UdWpX0mItwgQDXAU33CA=="
+    },
+    {
+      "id": "453f7cb4-70f8-4989-a1de-0e30a4c110c1",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00005891",
+      "date": "2026-12-01",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-01",
+      "timestamp": "2026-12-02T02:00:03.333Z",
+      "signature": "xUi3K4f2qr6k3/dfiqoZc6OEtQ6hyG0tY7Mwm35cmwu78Lgknyu4m23ntEW2qvkqYf6JQCk8QNDcl48+INS5Cg=="
+    },
+    {
+      "id": "ba651023-8327-493a-9c2b-3bd0087a034b",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00011783",
+      "date": "2026-12-01",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-01",
+      "timestamp": "2026-12-02T02:00:03.362Z",
+      "signature": "bXDmCzeSoYuiriRppQ9hnkOAiXel8wr9XjiPLWd6AB8IuwkPLcplcNxLwV97jw7d5epJTLcULRMysEnZDemGAw=="
+    },
+    {
+      "id": "106d6151-2628-4cfa-b029-6051077d8d3e",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00005891",
+      "date": "2026-12-01",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-01",
+      "timestamp": "2026-12-02T02:00:03.390Z",
+      "signature": "SQ99s/bK+utSn4wjWRZSpgAic9P9+cEh7C5AugYnJ/jRA2XbOjpC4FU9fqK2BuaMmxkMe+MJnHCh0TO4EaVSBw=="
+    }
+  ],
+  "day_hash": "5dade00391deebaae1e5b1a535cf9de71c6f85a5bd29233224ba934c9e2e5773"
+}
