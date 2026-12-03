@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-02",
+  "previous_hash": "5dade00391deebaae1e5b1a535cf9de71c6f85a5bd29233224ba934c9e2e5773",
+  "entries_count": 4,
+  "merkle_root": "f72ee841f92de49efb584b0ee9f4767dd5af0b8d4a6793a993a6f6b866d676bf",
+  "entries": [
+    {
+      "id": "c4a0eb4a-e94c-45a8-b254-8bfa3c14da08",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00035223",
+      "date": "2026-12-02",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-02",
+      "timestamp": "2026-12-03T02:00:03.668Z",
+      "signature": "ypVAwb7eMRCMQZfuWWEchcW+qN+k1kbGeBu6rNn45uu0qt9BaFG8SFPGyvDdLEyYOxiHHCuBOK/KzjPMut0DCA=="
+    },
+    {
+      "id": "830b23c6-9cc6-4c41-89d6-cd6d1c9413f9",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00005871",
+      "date": "2026-12-02",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-02",
+      "timestamp": "2026-12-03T02:00:03.700Z",
+      "signature": "+2EfhKjmE5G346kHZhVhX+KxHblFjTSCRKNp8zQewnU0IN46n0L9JmCad00ZqvmaSj2V9TRxmDSYbsKoNAoTAw=="
+    },
+    {
+      "id": "32b08555-92bc-4fb2-8e26-982c426d5292",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00005871",
+      "date": "2026-12-02",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-02",
+      "timestamp": "2026-12-03T02:00:03.729Z",
+      "signature": "hRT4BytHWpoWGms3f6hWJ9pY5qEM8VD5tISukecRaGLFioLdUrVFZYLDbkboHR2c/d070HzdxDX+7cl/KXgVBg=="
+    },
+    {
+      "id": "cf63c969-b8dd-4d4e-8ccc-431ea72431d9",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00011741",
+      "date": "2026-12-02",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-02",
+      "timestamp": "2026-12-03T02:00:03.757Z",
+      "signature": "jOvdz/PAcOeJo74NdhiMHpJCm6BLypUMxJjDFDyiMT6l/HdoJmhSuy/LvOhdwsW94F2iJJ3lWonmzmBl4RyvAQ=="
+    }
+  ],
+  "day_hash": "51427b88a64b773b8dfa41f1104e5e00e9e02a801d8b72308de3138f600f443e"
+}
