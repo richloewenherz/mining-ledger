@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-03",
+  "previous_hash": "51427b88a64b773b8dfa41f1104e5e00e9e02a801d8b72308de3138f600f443e",
+  "entries_count": 4,
+  "merkle_root": "198611643fb3f3c8fd2ffd9bff700dc432a4424ec7d63845e79a15f1158a93ab",
+  "entries": [
+    {
+      "id": "9946ffdd-c098-4fdc-aa2a-7f8031424f2b",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00032179",
+      "date": "2026-12-03",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-03",
+      "timestamp": "2026-12-04T02:00:02.806Z",
+      "signature": "nlYE7Z581teGWI9Wjpf8isacFsEqFcmizmCrf8IviZY38yxlC6nw/oAQ6M6GswKOvT7yAbPVSVQbKX9L0h7AAQ=="
+    },
+    {
+      "id": "ad79b6de-0a30-476c-8d4a-2dfdb726db2c",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00005363",
+      "date": "2026-12-03",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-03",
+      "timestamp": "2026-12-04T02:00:02.835Z",
+      "signature": "/O1c5FiiirfucVn6WOylQgwN4zGMBZul3AzLw92v7+LgFfdpLdJyhk9psUgzGyreNgNAiIwYTMGL8d3zVGZWDg=="
+    },
+    {
+      "id": "ad44959f-72a2-4773-954b-63e987ea3d4e",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00005363",
+      "date": "2026-12-03",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-03",
+      "timestamp": "2026-12-04T02:00:02.862Z",
+      "signature": "Sm2HU4XkGSJ3QUaGyaHnpK2Rn/YKG6s63HK5f+cTx6M1DP/bBqvL0Y85+kCCpWWVvx94Z4nXgC71h3sUen3oCA=="
+    },
+    {
+      "id": "aeab8849-8566-4355-b231-7fe5ea1772cc",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00010726",
+      "date": "2026-12-03",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-03",
+      "timestamp": "2026-12-04T02:00:02.889Z",
+      "signature": "UKTV9uUl9N6SNt74UHoQXGd2/Kl6GmBd9imbvDCXi8tvOn/65OuiTde2+Se0sejlFlQeFU3GVzhAYH6nhPh/Bw=="
+    }
+  ],
+  "day_hash": "dff6fb3da3ce14d7b2927bc99ff7174a250dd8e964e473e931d7e2874114f7eb"
+}
