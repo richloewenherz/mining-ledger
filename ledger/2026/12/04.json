@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-04",
+  "previous_hash": "dff6fb3da3ce14d7b2927bc99ff7174a250dd8e964e473e931d7e2874114f7eb",
+  "entries_count": 4,
+  "merkle_root": "c8958390bc8efbbe50be75c914e7a8a61b0744744fc5dbe252524949334c6482",
+  "entries": [
+    {
+      "id": "465fd812-123a-4054-a00b-4509991a0e00",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00032267",
+      "date": "2026-12-04",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-04",
+      "timestamp": "2026-12-05T02:00:04.462Z",
+      "signature": "nehVu0/5Dl8E3McSHXwPGWm2V7snTT25Z6KeBFA2uKQDp/YGiuAh8VfF5XqzqD0iKz+CmXxu3eK5mvCxr0zhCg=="
+    },
+    {
+      "id": "55c36c46-ac48-4b14-a5bb-2d13c9b6d96c",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00005378",
+      "date": "2026-12-04",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-04",
+      "timestamp": "2026-12-05T02:00:04.498Z",
+      "signature": "50WxiRqsIrLe3//1BFaShJnLFHVl5IkYZB/L0GPO/Uz2GaEbPL19mjA8DvGqn49/ivZDz9snuYlXrcWOHE06DQ=="
+    },
+    {
+      "id": "8f4e0310-1f48-4876-9875-c631a175d42f",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00005378",
+      "date": "2026-12-04",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-04",
+      "timestamp": "2026-12-05T02:00:04.526Z",
+      "signature": "ar4LwIY9mzsxxlRm7B2VK8J1m4+ziWFvo7u+CyKcZyLgtyNH3ImvN6m3KIFrX0AjwJrBxe6XvMBqQR1HAvcnAA=="
+    },
+    {
+      "id": "7c549d23-57e5-4dab-9f27-52ccf01c2a96",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00010756",
+      "date": "2026-12-04",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-04",
+      "timestamp": "2026-12-05T02:00:04.552Z",
+      "signature": "1kX3JOHE/bkqn670e1TBVcMpAfj0xH8+mJzxzJlnMedZnpTYre0HOc04hrva5nV9+tqF+lnattQibtgFt6uQCw=="
+    }
+  ],
+  "day_hash": "edf494421edb40ddec55f8009aa948cdf64cc6738670839c924fbb89ac3c3c1f"
+}
