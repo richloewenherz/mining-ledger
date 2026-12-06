@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-05",
+  "previous_hash": "edf494421edb40ddec55f8009aa948cdf64cc6738670839c924fbb89ac3c3c1f",
+  "entries_count": 4,
+  "merkle_root": "273931684bb9dd6257665175b5fcdafa8a08d65c402760a378c2e9736e1c9230",
+  "entries": [
+    {
+      "id": "07cb0a30-6666-4dab-8552-114046ceef2a",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00007758",
+      "date": "2026-12-05",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-05",
+      "timestamp": "2026-12-06T02:00:02.992Z",
+      "signature": "6gDUYoXu8CN6JIDMAZLuRnUbHJeA41ftKUarX2hokN/P9jmH5LjEYQjR3X5tCYEflIHgOcLkqpDh+H2PFlIsCw=="
+    },
+    {
+      "id": "cc867774-8cd3-4329-a415-541b29b9bdc2",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00046550",
+      "date": "2026-12-05",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-05",
+      "timestamp": "2026-12-06T02:00:03.030Z",
+      "signature": "WaNWqSPOMMlSkPUKYCt8WjViehyK/LnCWbtmGGDpv0eMMvjO5dtTdLU7jyA9AtKHvZE+dFklqoFQYMZm/CN1Ag=="
+    },
+    {
+      "id": "2363a9be-1821-4362-a15b-730261235206",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00007758",
+      "date": "2026-12-05",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-05",
+      "timestamp": "2026-12-06T02:00:03.062Z",
+      "signature": "/ghjElSNnuATYPBDYJyTDJizpeIstmfFoyEAtqj6NWrGkK1NAo4oJzexzW1k8Y1JwJBleM2lUcIFU12wMtvwBQ=="
+    },
+    {
+      "id": "202fb523-04bb-42ae-b935-1b48a6fc897b",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00015517",
+      "date": "2026-12-05",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-05",
+      "timestamp": "2026-12-06T02:00:03.089Z",
+      "signature": "jAUp5wL1xAUzku6kxvvPtUycxY74Tc7eB/AQ6LiIauDAGaVS8DAUQ2Ogrv7mflIrbfgTFMXyDKNng9BsMv8zBQ=="
+    }
+  ],
+  "day_hash": "f5c516de7dfb0bcddc27c83708f2de7aa091df8f52995d69c0bb7209b164bda0"
+}
