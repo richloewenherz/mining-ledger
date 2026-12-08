@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-07",
+  "previous_hash": "441d94ed6c9758261bcf84e73f3238f864bdc6daa1472c985e91619da53283eb",
+  "entries_count": 4,
+  "merkle_root": "4f07025f5b5cfced9fee9aa20c13ca5a4b35fcd089aff84bcd5d49ec684c74d7",
+  "entries": [
+    {
+      "id": "db03a792-4b08-49b3-bfa1-358b40239305",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00030284",
+      "date": "2026-12-07",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-07",
+      "timestamp": "2026-12-08T02:00:02.936Z",
+      "signature": "iUGDnUiVibxr7R+1aWUjA2A1I3gnhJ+LRywpa+QVC3v4a1IQGga9E2ffQBFwbA7nHxPt+f4Xt39A8EXbBtKWCg=="
+    },
+    {
+      "id": "daf119ca-9fda-4d58-a182-e492d6c9ac27",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00010095",
+      "date": "2026-12-07",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-07",
+      "timestamp": "2026-12-08T02:00:02.986Z",
+      "signature": "Y8peRKPjRVt1Z3ZbX7smcujGtUh0eJQQ3wIxzy8uGZLWXI6mL7fIx0pyw/6ikXzlZBvZ59TmtAmLTP5HwY01Bw=="
+    },
+    {
+      "id": "5b34ca33-7e5e-47a0-be42-7e70cf3aa32c",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00005047",
+      "date": "2026-12-07",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-07",
+      "timestamp": "2026-12-08T02:00:03.030Z",
+      "signature": "ENl5PnqvQTbG8XvBZkyj0jBlBxS21JYHaBJ1dYyy8N4NDt9KtRKzvJJj8vq7Zmr5iuhnBMZhZtcnVQvCVTnCCQ=="
+    },
+    {
+      "id": "fc010b28-de16-4945-8e3b-1f495b025be8",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00005047",
+      "date": "2026-12-07",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-07",
+      "timestamp": "2026-12-08T02:00:03.063Z",
+      "signature": "DM4U4Q/WjmaF89H+/mBqrGkk6FuIjnAn7mfM4afRG11at2ikqvnVLe5GnUsxDIB2HYbJ4mdH9vpG9N8y2PNdAQ=="
+    }
+  ],
+  "day_hash": "970b0d96ae57270c0753294dac62a1af26ab7cf08d94d61c4e6c2851dbbc1ee3"
+}
