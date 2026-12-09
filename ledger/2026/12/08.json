@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-08",
+  "previous_hash": "970b0d96ae57270c0753294dac62a1af26ab7cf08d94d61c4e6c2851dbbc1ee3",
+  "entries_count": 4,
+  "merkle_root": "6e4d50094c3a15298450c4d0bad93fbab6acc0bff5790d260beef916925ab877",
+  "entries": [
+    {
+      "id": "a4552b08-9dc3-4ea8-859f-f9e95a3e6701",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00018769",
+      "date": "2026-12-08",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-08",
+      "timestamp": "2026-12-09T02:00:03.821Z",
+      "signature": "BVSfLzBSBX8UxXpgsIOk/ku/xewUXqlmwFtka+lptd0db1uOU++x1c0Xrv28sdS51JNnMH4nOdINHmJgnPwvAw=="
+    },
+    {
+      "id": "9e364424-418a-4a62-ad03-a5b82939ef1f",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00006256",
+      "date": "2026-12-08",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-08",
+      "timestamp": "2026-12-09T02:00:03.858Z",
+      "signature": "x4EbnSyj/66g6gssnrlkXuvxxplJ0qb/1d+b6jCUB9kjuMOT/wjQToHX+l+reDeZw0IkloLaT2WZQjysKD/gBw=="
+    },
+    {
+      "id": "deaf1a61-800f-42f5-a025-7a3445db3750",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00003128",
+      "date": "2026-12-08",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-08",
+      "timestamp": "2026-12-09T02:00:03.893Z",
+      "signature": "3cuMUqd0hlBHA4/ZlJv1ysNplg2IZbpIn2FY4ZbYEzSsiCnl2WySqhCGssJ5opQD318D/Iqxa1IQF5MZ1TcOAg=="
+    },
+    {
+      "id": "6dcd6f21-7d82-4d17-8d49-9746ed47353c",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00003128",
+      "date": "2026-12-08",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-08",
+      "timestamp": "2026-12-09T02:00:03.925Z",
+      "signature": "aGUcYiz4FO9BcZ5p1fkh7CtsCGSiRQHTib4soAzrOTzV34VI8bbZiY2NfMcrJ99RejNVDMQ4EfUay3vbRDmvBQ=="
+    }
+  ],
+  "day_hash": "aaea7089d5b59f490d752330c8e6e54bab2db091a763070696c766dbb272ea7a"
+}
