@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-14",
+  "previous_hash": "0e5b12ac0a1b34adcaf077d635026b9dc8de54cd2677162aa87e0438ba771aa3",
+  "entries_count": 4,
+  "merkle_root": "13c1fccd8351caefc16eabbd5fdd6e6451af698469d3084d6d42fa1f32001c29",
+  "entries": [
+    {
+      "id": "5d70b364-c4b0-44db-a950-bde038ec9cb7",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00041459",
+      "date": "2026-12-14",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-14",
+      "timestamp": "2026-12-15T02:00:05.879Z",
+      "signature": "3LbgjrLJetk+tJJGPizrqmmh5Jqr1jnDGFkWasb+uITOB+VKY/2GCU3XQjhMhQw1jqbDSXIBq+yinDqNVro/Cw=="
+    },
+    {
+      "id": "a57b8c9d-baa4-4ff7-95b2-800b875b472c",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00013820",
+      "date": "2026-12-14",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-14",
+      "timestamp": "2026-12-15T02:00:05.930Z",
+      "signature": "040PKPphz60yE18YOPLaRJIeot0kMGGoE2tIfm53VIQCYZYidM9xOVh6wb2R40Piz4nItLKNOKS13Us/OGgEDA=="
+    },
+    {
+      "id": "572f818a-a71d-4522-a4d5-264ab30901be",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00006910",
+      "date": "2026-12-14",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-14",
+      "timestamp": "2026-12-15T02:00:05.964Z",
+      "signature": "uKEhJal59OClgYcKrwvtByF6m8f757ovon+oweCrCIXyGCjbe9cOA1TNUu8Ca+4NepwMGHJTcbFt897GLHVICQ=="
+    },
+    {
+      "id": "cd131497-72aa-42a6-8ae4-c347d3267ca8",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00006910",
+      "date": "2026-12-14",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-14",
+      "timestamp": "2026-12-15T02:00:05.995Z",
+      "signature": "Gzzr03hjKU9/5nEG57gOxt/MmD/Q86wiwSv+fwvJV/TkJSXPl10psyeUbV03wlpVwRPCDFUQ81qu8MTJLeOoBw=="
+    }
+  ],
+  "day_hash": "014f070105f1ae7681c15fcfe6b0623583d4a9e54954425fb9fd72eb3fbf8003"
+}
