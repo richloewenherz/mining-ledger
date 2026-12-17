@@ -1,14 +1,14 @@
 {
   "balances": {
-    "mbc_845c0b9c056fdcdb": "0.05704531",
-    "mbc_8fde24113463b465": "0.05704531",
-    "mbc_9b28d5660930cec5": "0.11409038",
+    "mbc_845c0b9c056fdcdb": "0.05710318",
+    "mbc_8fde24113463b465": "0.05710318",
+    "mbc_9b28d5660930cec5": "0.11420611",
     "mbc_aa821f4012a32c44": "0.29998840",
-    "mbc_f4527e404334215d": "0.34227104"
+    "mbc_f4527e404334215d": "0.34261824"
   },
-  "computed_at": "2026-12-16T02:00:07.041Z",
-  "hash": "2bad9d7397663f8faada1d0bebc3da60b7dda494ff6c2392c2fb5e624d8a1911",
-  "signature": "pUURSAwbiHOJN3mzvPMqqwQVoHtzdCEp6R6Eja/dS/5xRTA26r2BdH/2NMkI3X9WfGYjgsU+vHNRK9tZmUPyDw==",
-  "last_date": "2026-12-15",
-  "chain_tip_hash": "ed55aadefb604b49d30a9220ff2ccee69a45311f190ebd17c90fadfed4a14bf7"
+  "computed_at": "2026-12-17T02:00:02.978Z",
+  "hash": "3c7bb37cb7f0a33bc2886a01ee40f12f1ab3fb0f2dc142f04c9e83166746e578",
+  "signature": "7ayTKHT37CZoPe3MPfUUDrMhHJpZugXmXTq6xdMz0WAmOHbTZeGzo+XCkqhVB6IHz16T9mzAfC+s7Az0gJtOBA==",
+  "last_date": "2026-12-16",
+  "chain_tip_hash": "f5a46e243e8cdc1183d176d097b889d2ee4079d872d68dac1e2d82c41ec66769"
 }
