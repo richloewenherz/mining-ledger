@@ -21,8 +21,8 @@ ledger/
     └── MM/
         └── DD.json       ← Signed entries for that day
 
-balances/
-└── current.json          ← Running balance per wallet
+credited/
+└── totals.json           ← Credited total per wallet ID (payouts are not in this record)
 
 pubkey.pem                ← Public key for signature verification
 schema/
