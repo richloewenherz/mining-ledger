@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-19",
+  "previous_hash": "4a011fd1fa5a3d5aa66c8043a3363ad93abe5b04ffaceb04d95504592872032d",
+  "entries_count": 4,
+  "merkle_root": "bd7d4bd67af37db5de728a1c4eb1a16aa19f7c037abede13cea5dced4f75847e",
+  "entries": [
+    {
+      "id": "2ace957c-0eaf-4211-bbbe-3a6e0258b4ee",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00057229",
+      "date": "2026-12-19",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-19",
+      "timestamp": "2026-12-20T02:00:05.348Z",
+      "signature": "mHYmIwMjBjBnUF1om+gVJ8ADmhf+PXBcHK3+nnYQNKwIQsuxuh6wPWHBCOex8WseajHI3R/o0QhZiPpWuo7gCg=="
+    },
+    {
+      "id": "71c4acc3-2b6a-49ef-baf1-8fb336aea01d",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00009538",
+      "date": "2026-12-19",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-19",
+      "timestamp": "2026-12-20T02:00:05.393Z",
+      "signature": "7lUrsk37UldSOiXWl3d9a1fQeL5cOdr33Up3OTRKwMl2eOSWfDOiz/7Wa3rSFsqsnACvm98Sh478zy8SJNF9Bw=="
+    },
+    {
+      "id": "3ddaac0c-67a3-462d-8866-7373744a37ac",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00019076",
+      "date": "2026-12-19",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-19",
+      "timestamp": "2026-12-20T02:00:05.425Z",
+      "signature": "PLf/hCRao0kZxXRavg8GwsCOBRlsxiG2+WkTcPG9AdGSjiIvcONgHXy3sSc0j/2b4s/hDzRWfwEWe5JIA468Dw=="
+    },
+    {
+      "id": "150ec41c-5838-45f5-a7f9-312f44e5f9ac",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00009538",
+      "date": "2026-12-19",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-19",
+      "timestamp": "2026-12-20T02:00:05.450Z",
+      "signature": "IIYxBva+l9Xg8J0YZC10IdcDjhRNveP7rjqpMrCUOhBd3B93aITvBODsKpI+NVAxno6FYSv2pszv1zLX+7T7DQ=="
+    }
+  ],
+  "day_hash": "6699b159d9af9cdd9cebfc7cdad08a21d993d3aa99c516a86a4fde5ada131e25"
+}
