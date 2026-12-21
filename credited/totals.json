@@ -1,14 +1,14 @@
 {
   "credited_btc": {
-    "mbc_845c0b9c056fdcdb": "0.05731810",
-    "mbc_8fde24113463b465": "0.05731810",
-    "mbc_9b28d5660930cec5": "0.11463594",
+    "mbc_845c0b9c056fdcdb": "0.05742090",
+    "mbc_8fde24113463b465": "0.05742090",
+    "mbc_9b28d5660930cec5": "0.11484153",
     "mbc_aa821f4012a32c44": "0.29998840",
-    "mbc_f4527e404334215d": "0.34390776"
+    "mbc_f4527e404334215d": "0.34452454"
   },
-  "computed_at": "2026-12-20T02:00:05.480Z",
-  "hash": "e1a6858ae76ba9d92fdfed85b280e7d225f8463a4586a387b78a2ac296765c53",
-  "signature": "GUDy96gweGL1lCHShJ75EWEd6k3+N0kcCmcjFyvNHt8mOBiRw7+jL2WS+DD8yN0VmKfV3eQujLcnyGp5u8HWDg==",
-  "last_date": "2026-12-19",
-  "chain_tip_hash": "6699b159d9af9cdd9cebfc7cdad08a21d993d3aa99c516a86a4fde5ada131e25"
+  "computed_at": "2026-12-21T02:00:04.311Z",
+  "hash": "a16b5564811dbe50bdad6dd27589694deebf024b29411b0702f0b47d7f9086c9",
+  "signature": "LBZgRgEltFVG3TtV4V1lW23A0hpVp/mplPgBvbTl8CI6f2XZgJpXvO/g+0ka8PtQh8balWDPCdPZYayGlOHPCg==",
+  "last_date": "2026-12-20",
+  "chain_tip_hash": "a7fb7d3084a189ba9d1ab2afd4ee05c1805011e8000c5aed83aeb7d2d8c42237"
 }
