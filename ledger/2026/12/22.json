@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-22",
+  "previous_hash": "01f38aca76d18f42cdc6fb67c1f77ac69f7bf18fd1176708d55d70b5bd107c75",
+  "entries_count": 4,
+  "merkle_root": "d31864bd948980e1dcf0cb5de49eeffcc5ee1e2715a938f77d6cae5ac630023b",
+  "entries": [
+    {
+      "id": "ace2f61a-45be-40e8-9087-0422311c7424",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00038080",
+      "date": "2026-12-22",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-22",
+      "timestamp": "2026-12-23T02:00:03.679Z",
+      "signature": "/JM+B8/9QuKB5oBm6UZLJENenAAwbA8I9QG3+k4SY8k/P/sc7jz3j8AqKd3HYGmCdThKkaSmhyMV1uhPM6jGDw=="
+    },
+    {
+      "id": "3b5da394-86bd-4019-8649-004470463669",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00006347",
+      "date": "2026-12-22",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-22",
+      "timestamp": "2026-12-23T02:00:03.715Z",
+      "signature": "NsX6cpl/+5fhR9eodCI44clqqxqs5iBP9oJtN5iiC49gbNoC4JIyaHUNyjfIiOXI1FxI53SL63ciUF31cnZHDQ=="
+    },
+    {
+      "id": "aeac3a31-bbc4-4e77-8a8f-28fbd808baa6",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00012693",
+      "date": "2026-12-22",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-22",
+      "timestamp": "2026-12-23T02:00:03.750Z",
+      "signature": "6vgbDI2M4G49/K+ytDUPz3p4JDxHywlED/LWfJZYKFtZWxLFnon7f/sv/TmYobk0c9i1Ejq+rOas8PujBwWmBg=="
+    },
+    {
+      "id": "137970f1-4fcd-40a8-9a22-e01f164232c6",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00006347",
+      "date": "2026-12-22",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-22",
+      "timestamp": "2026-12-23T02:00:03.784Z",
+      "signature": "eBLOTDuKP4AUrkhC17eK1oPgoJFBP6E5R43haoZVoDg/roelN2Nja/t/arPNT/f6KG4v7/rm2C0n9l1ZEXK8CA=="
+    }
+  ],
+  "day_hash": "a14e516918c08ce49e222a54c4d9267509d8b5479cb6abc23dc4f7e80ae2aaa8"
+}
