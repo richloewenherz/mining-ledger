@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-24",
+  "previous_hash": "e99f0c0a92fdba5a714cfae986438c3bad433c7489a387f8d242e6b4f699cf7b",
+  "entries_count": 4,
+  "merkle_root": "c12ba16552afcf2dc1a85a808c77d00fc372f27561d67d93caa9f65c5f3a44e7",
+  "entries": [
+    {
+      "id": "765b4ffe-8e2a-4f7c-93c5-22b7bac20b60",
+      "wallet_id": "mbc_f4527e404334215d",
+      "type": "credit",
+      "amount_btc": "0.00038079",
+      "date": "2026-12-24",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-24",
+      "timestamp": "2026-12-25T02:00:04.759Z",
+      "signature": "kl/e+RG068DURMkgDvNjaEB+2rvPI1+8CYnWhSGC339FKnzvn/DubimweZh1MU4g1nLOPyOAVBDwSBDtBpt3Cg=="
+    },
+    {
+      "id": "0e5015d6-6611-416d-82a0-8aa7a430edd5",
+      "wallet_id": "mbc_8fde24113463b465",
+      "type": "credit",
+      "amount_btc": "0.00006347",
+      "date": "2026-12-24",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-24",
+      "timestamp": "2026-12-25T02:00:04.794Z",
+      "signature": "LNbef4NFruuCGAVlTpCm9vjxLMIqjtHVJFYDPBEExGHaWmx/TD3GTYexelfiVLIcU4w8TPgW2pbWc9VJ1nOVDw=="
+    },
+    {
+      "id": "e8662649-446a-44ea-85d6-4f64cde7c110",
+      "wallet_id": "mbc_845c0b9c056fdcdb",
+      "type": "credit",
+      "amount_btc": "0.00006347",
+      "date": "2026-12-24",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-24",
+      "timestamp": "2026-12-25T02:00:04.815Z",
+      "signature": "yCzVnvfeJ8/TF2mh/Ze8niGn3nx/3bxuf5VrBYlAw0/6Bo1muFf6hjAE7BJPjanAET0Ptn/DHi770Eep6AfhDg=="
+    },
+    {
+      "id": "0d1e17fe-75ae-483b-9d5a-bb4d23ea1a32",
+      "wallet_id": "mbc_9b28d5660930cec5",
+      "type": "credit",
+      "amount_btc": "0.00012693",
+      "date": "2026-12-24",
+      "source": "daily_mining_earnings",
+      "ref": "daily_mining_earnings:2026-12-24",
+      "timestamp": "2026-12-25T02:00:04.836Z",
+      "signature": "xMdRBPdJPWL+nC8aIiJpRIophI/oHr1zgaAx0tZIHC5WuWnSLQkpdjjKjfyd9wORCYe4fH2912ocKtdw2+Y0CQ=="
+    }
+  ],
+  "day_hash": "94622b43b9d5667b4b623cae0f71cbe15eff13a5040c9479f0791e352a62f6fc"
+}
